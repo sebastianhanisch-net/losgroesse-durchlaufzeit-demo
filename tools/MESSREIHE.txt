@@ -1,0 +1,85 @@
+A. Form der Kurve (gesammelte Teile, alle berechneten Q je Zelle)
+  fest: 25 von 25 Zellen mit höchstens einem Richtungswechsel (erst fallend), 3915 Losgrößen; Minimum nie am oberen Rand: 25 von 25
+  exponentiell: 25 von 25 Zellen mit höchstens einem Richtungswechsel (erst fallend), 3915 Losgrößen; Minimum nie am oberen Rand: 25 von 25
+  Zellen mit Q* >= 10: 15; 1,25 Q*: 1.075 bis 1.141 (Median 1.102); 2 Q*: 1.468 bis 1.758 (Median 1.607)
+  0,8 Q*: überlastet 8, nicht gerechnet 0, sonst 7 Zellen 1.110 bis 2.854 (Median 1.248)
+  Q* = 1: rho_p=30 s=1: W(1)=3.500 W(2)=5.075
+B. Lage des Minimums
+  Zellen mit Q_min >= 10: 12; Q*/Q_min 1.14 bis 1.44 (Median 1.23); Auslastung bei Q* 0.885 bis 0.988 (Median 0.959)
+  rho_p=30: Q* je s = [1, 2, 4, 6, 11]; Q*/Q_min = [2.33, 2.33, 1.87, 1.4, 1.28]
+  rho_p=50: Q* je s = [2, 3, 7, 13, 24]; Q*/Q_min = [2.0, 1.5, 1.4, 1.3, 1.2]
+  rho_p=70: Q* je s = [4, 7, 16, 29, 55]; Q*/Q_min = [1.71, 1.5, 1.37, 1.24, 1.18]
+  rho_p=80: Q* je s = [7, 12, 26, 49, 92]; Q*/Q_min = [1.75, 1.5, 1.3, 1.23, 1.15]
+  rho_p=90: Q* je s = [15, 26, 58, 108, 205]; Q*/Q_min = [1.67, 1.44, 1.29, 1.2, 1.14]
+  Grundfall Q=43: W=119.041 Auslastung=0.9860 Bestand=95.23
+  Grundfall Q=49: W=101.087 Auslastung=0.9633 Bestand=80.87
+  Grundfall Q=55: W=105.352 Auslastung=0.9455 Bestand=84.28
+  Grundfall Q=61: W=112.789 Auslastung=0.9311 Bestand=90.23
+  Grundfall Q=100: W=172.663 Auslastung=0.8800 Bestand=138.13
+  Grundfall Q=200: W=334.422 Auslastung=0.8400 Bestand=267.54
+  Grundfall Q*=49 W*=101.0875; W(39)=None (Q_min=40)
+  Schwelle: Q = 1 ist am besten bis zu dieser Rüstzeit s (bisektiert mit der Wurzelrechnung, Vergleich Q = 1 gegen 2 und 3)
+    rho_p=30: s = 1.4390 min
+    rho_p=50: s = 0.5777 min
+    rho_p=70: s = 0.2125 min
+    rho_p=80: s = 0.1054 min
+    rho_p=90: s = 0.0326 min
+    rho_p=95: s = 0.0097 min
+C. Näherungen
+  fest: Kingman-Q* gleich in 25 von 25 (größter Abstand 0); Fehler bei Q* 0.00 bis 6.11 (Median 4.69) %
+  exponentiell: Kingman-Q* gleich in 25 von 25 (größter Abstand 0); Fehler bei Q* 0.00 bis 7.95 (Median 5.29) %
+  Kingman-Fehler bei 1,25 Q*: 0.00 bis 6.15 (Median 4.53) %; bei 2 Q*: 1.06 bis 5.69 (Median 2.87) %
+  Verwechselte Formel (ca2 = 1, gesammelte Teile, feste Rüstzeit)
+    alle 25 Zellen: Überschätzung bei Q* 0 bis 2421 (Median 304) %, bei 2 Q* 16 bis 549 (Median 130) %; das gewählte Q kostet 1.000 bis 1.520 (Median 1.126)
+    12 Zellen mit Q_min >= 10: Überschätzung bei Q* 211 bis 2421 (Median 691) %, bei 2 Q* 66 bis 549 (Median 230) %; das gewählte Q kostet 1.126 bis 1.520 (Median 1.301)
+D. Ankunftsannahme (feste Rüstzeit, ganzes Los)
+  geschlossen gegen Aufzählung, größte Abweichung: feste Bearbeitung 0.45, exponentiell 0.59 Teile (25 Zellen)
+  12 Zellen: Q*(Auftragslose)/Q_min 2.00 bis 2.20 (Median 2.02); exponentiell 2.04 bis 2.40 (Median 2.12)
+  12 Zellen: Q*(Auftragslose)/Q*(Teile) 1.38 bis 1.79 (Median 1.66); exponentiell 1.42 bis 2.00 (Median 1.75)
+  12 Zellen: Q der Auftragslose bei gesammelten Teilen 1.147 bis 1.557 (Median 1.396)
+  12 Zellen: Q der gesammelten Teile bei Auftragslosen 1.175 bis 2.340 (Median 1.652)
+  Grundfall: Auftragslose Q*=81 T=494.95; verwechselt bei Q=49 862.56, Q=77 wahre W=136.38; T(49)/T* = 1.6821
+  s=1, rho_p=80: Q* Teile 7, Auftragslose 8, verwechselt 8; Kosten falsche Wahl 1.0311 / 1.0236 / 1.0311
+E. Streuende Rüstzeit und Weitergabe einzelner Teile
+  exponentiell gegen fest, 25 Zellen: W* +2.0 bis 31.3 (Median 11.3) %; Q* um 0 bis 17 Teile größer
+  rho_p=50 s=10: fest Q*=13 W*=39.62 | exp Q*=16 W*=49.50 | einzeln Q*=14 W*=33.56 | ohne Losbildung Q*=14
+  rho_p=80 s=10: fest Q*=49 W*=101.09 | exp Q*=54 W*=117.29 | einzeln Q*=50 W*=76.84 | ohne Losbildung Q*=51
+  rho_p=70 s=5: fest Q*=16 W*=37.21 | exp Q*=17 W*=42.67 | einzeln Q*=16 W*=29.71 | ohne Losbildung Q*=17
+F. EOQ (Kostenmodell ist eine Annahme)
+  Definition 1: nicht ausführbar 45 von 96, gerechnet 51; Kosten Median 1.061 Max 2.272, über 5 % in 34; Durchlaufzeit Median 1.729 Max 8.596
+    Lage je gamma (über/unter/gleich): {3: (16, 0, 0), 10: (15, 0, 1), 30: (12, 4, 0), 100: (7, 8, 1), 300: (3, 13, 0), 1000: (1, 15, 0)}
+    gamma <= 30 über: 43/48; gamma >= 300 unter: 28/32
+  Definition 2: nicht ausführbar 45 von 96, gerechnet 51; Kosten Median 1.142 Max 1.990, über 5 % in 40; Durchlaufzeit Median 1.729 Max 8.596
+    Lage je gamma (über/unter/gleich): {3: (16, 0, 0), 10: (14, 0, 2), 30: (11, 4, 1), 100: (7, 9, 0), 300: (3, 13, 0), 1000: (1, 15, 0)}
+    gamma <= 30 über: 41/48; gamma >= 300 unter: 28/32
+  rho_p=80 s=10 gamma=30 Def 1: EOQ=22 Auslastung=1.1636 Q_C=49 Q_W=49 Kosten=None Durchlauf=None
+  rho_p=80 s=10 gamma=30 Def 2: EOQ=22 Auslastung=1.1636 Q_C=48 Q_W=49 Kosten=None Durchlauf=None
+  rho_p=80 s=10 gamma=100 Def 1: EOQ=40 Auslastung=1.0000 Q_C=50 Q_W=49 Kosten=None Durchlauf=None
+  rho_p=80 s=10 gamma=100 Def 2: EOQ=40 Auslastung=1.0000 Q_C=48 Q_W=49 Kosten=None Durchlauf=None
+  rho_p=80 s=10 gamma=300 Def 1: EOQ=69 Auslastung=0.9159 Q_C=54 Q_W=49 Kosten=1.049057941375381 Durchlauf=1.2289473669541628
+  rho_p=80 s=10 gamma=300 Def 2: EOQ=69 Auslastung=0.9159 Q_C=51 Q_W=49 Kosten=1.0953562766538059 Durchlauf=1.2289473669541628
+  rho_p=80 s=20 gamma=300 Def 1: EOQ=98 Auslastung=0.9633 Q_C=96 Q_W=92 Kosten=1.0011394899782022 Durchlauf=1.015832287646634
+  rho_p=80 s=20 gamma=300 Def 2: EOQ=98 Auslastung=0.9633 Q_C=93 Q_W=92 Kosten=1.0088710222514872 Durchlauf=1.015832287646634
+G. Mehrere Varianten (data/lgd_varianten.json)
+  N=1: 41: 195.3±4.6, 43: 119.6±0.8, 45: 105.9±0.3, 49: 101.1±0.1, 55: 105.4±0.0, 61: 112.8±0.0
+    bestes Q=49 W=101.09 Verhältnis zu N=1: 1.00; Losbildung 30.0; Nachbar 55 +4.28 (SE 0.05)
+  N=2: 41: 234.6±4.6, 43: 160.5±0.8, 45: 148.3±0.3, 49: 146.7±0.1, 55: 155.7±0.1, 61: 167.9±0.0
+    bestes Q=49 W=146.75 Verhältnis zu N=1: 1.45; Losbildung 60.0; Nachbar 45 +1.57 (SE 0.25)
+  N=4: 41: 305.1±4.7, 43: 233.6±0.8, 45: 224.2±0.4, 49: 227.8±0.1, 55: 245.1±0.1, 61: 265.8±0.1
+    bestes Q=45 W=224.21 Verhältnis zu N=1: 2.22; Losbildung 110.0; Nachbar 49 +3.62 (SE 0.30)
+  N=8: 41: 432.8±4.7, 43: 366.8±0.8, 45: 361.7±0.4, 49: 375.5±0.2, 55: 408.2±0.2, 61: 445.1±0.2
+    bestes Q=45 W=361.73 Verhältnis zu N=1: 3.58; Losbildung 220.0; Nachbar 43 +5.12 (SE 0.47)
+  N=16: 41: 674.2±4.8, 43: 613.9±0.9, 45: 617.7±0.4, 49: 650.9±0.3, 55: 713.6±0.3, 61: 781.2±0.4
+    bestes Q=43 W=613.90 Verhältnis zu N=1: 6.07; Losbildung 420.0; Nachbar 45 +3.83 (SE 0.82)
+  exakt N=1 bei Q=49: 101.087
+  Kapazitätstest rho_p=50 s=5 gamma=100: N=1: Q=22 u=0.6136, N=2: Q=16 u=0.6562, N=4: Q=11 u=0.7273, N=8: Q=8 u=0.8125, N=16: Q=6 u=0.9167, N=32: Q=4 u=1.1250
+  Kapazitätstest rho_p=80 s=5 gamma=100: N=1: Q=28 u=0.9429, N=2: Q=20 u=1.0000, N=4: Q=14 u=1.0857, N=8: Q=10 u=1.2000, N=16: Q=7 u=1.3714, N=32: Q=5 u=1.6000
+H. Simulation der Demo gegen exakt (10 Läufe zu 400000 Teilen, Zufalls-Seeds ab 1)
+  rho_p=80 s=10 Q=49 fest teile: 100.579 ± 0.227 gegen 101.087 (-0.50 %)
+  rho_p=80 s=10 Q=55 fest teile: 105.153 ± 0.087 gegen 105.352 (-0.19 %)
+  rho_p=80 s=10 Q=100 fest teile: 172.733 ± 0.031 gegen 172.663 (+0.04 %)
+  rho_p=50 s=10 Q=13 fest teile: 39.602 ± 0.035 gegen 39.624 (-0.06 %)
+  rho_p=80 s=10 Q=60 exponentiell teile: 120.366 ± 0.500 gegen 120.133 (+0.19 %)
+  rho_p=80 s=10 Q=100 exponentiell teile: 174.706 ± 0.071 gegen 174.721 (-0.01 %)
+  rho_p=80 s=10 Q=81 fest lose: 479.182 ± 20.780 gegen 494.951 (-3.19 %)
+  rho_p=80 s=10 Q=43 fest teile: 115.601 ± 1.473 gegen 119.041 (-2.89 %)
