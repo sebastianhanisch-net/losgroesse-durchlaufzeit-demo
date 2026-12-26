@@ -56,6 +56,17 @@ st.html(kopf_css(dunkles_design()))
 with st.container(key="kopf"):
     st.title("📦 Losgröße und Durchlaufzeit: Fertigungslose mit Rüstzeit")
 st.markdown(T.EINLEITUNG)
+
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/losgroesse-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Eine Maschine einer erfundenen Fertigungslinie muss vor jedem Los erst hergerichtet werden. Sind die Lose zu klein, geht so viel Zeit für das Rüsten verloren, dass die Maschine mit der ankommenden Arbeit nicht nachkommt. Sind die Lose zu groß, warten die Teile lange, bis ihr Los voll und fertig bearbeitet ist. Dazwischen liegt meist eine Losgröße, bei der die Teile am schnellsten durchlaufen. Wo sie liegt, hängt auch davon ab, wie die Arbeit ankommt: Teil für Teil oder als ganze Aufträge. Eine bekannte Kostenformel prüft nicht, ob die Maschine mit ihrem Vorschlag nachkommt. Alle Werte sind angenommen, und nichts davon ist eine Beratung.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/losgroesse-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
 st.caption(T.ANNAHME_ZEILE)
 st.caption("🔗 Die Adresszeile oben spiegelt Ihre Einstellungen wider (außer der Kennzahl der Karte und dem Zufalls-Seed der Simulation) – "
            "einfach kopieren, um ein Szenario zu teilen.")
@@ -256,6 +267,27 @@ with st.expander("🚧 Wo die Annahmen enden"):
     st.markdown(T.GRENZEN)
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/losgroesse-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind eine Station mit Rüstzeit je Los, die Ankünfte der Arbeit und die Bearbeitungszeit je Teil. Gesucht ist die Losgröße $Q$ mit der kleinsten mittleren Durchlaufzeit.
+
+| Symbol | Bedeutung |
+|---|---|
+| $\lambda$ | ankommende Teile je Minute |
+| $p$ | Bearbeitungszeit je Teil |
+| $s$ | mittlere Rüstzeit je Los |
+| $Q$ | Losgröße in Teilen |
+| $\rho(Q)$ | Auslastung der Station mit Rüsten |
+| $Q_{\min}$ | Grenze: nur größere Lose sind ausführbar |
+| $W$ | mittlere Durchlaufzeit je Teil |
+| $Y$ | Teile, die beim Start eines Loses zurückbleiben |
+| $c_a^2$, $c_s^2$ | quadrierte Variationskoeffizienten der Losabstände und der Losbelegung |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/losgroesse-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(T.LESEHILFE)
     st.markdown(T.MODELL_1)
     st.markdown(T.MODELL_2)
