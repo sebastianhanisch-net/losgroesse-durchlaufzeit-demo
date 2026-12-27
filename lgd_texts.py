@@ -79,25 +79,18 @@ GRENZEN = """
 """
 
 LESEHILFE = r"""
-**Gegeben:** eine Station, Teile als Poisson-Strom mit Rate $\lambda$, Bearbeitung $p$ je Teil, Rüstzeit $s$ je Los.
-**Gesucht:** die Losgröße $Q$ mit der kleinsten mittleren Durchlaufzeit $W(Q)$.
+**Weitere Zeichen in den Formeln**
 
 | Symbol | Bedeutung |
 |---|---|
-| $\lambda$ | Teile je Minute |
-| $p$, $s$ | Bearbeitungszeit je Teil (fest, hier 1 min), Rüstzeit je Los (fest oder exponentiell mit Mittel $s$) |
-| $Q$ | Losgröße in Teilen |
-| $\rho(Q)$, $\rho_p$ | Auslastung mit und ohne Rüsten |
-| $Q_{\min}$ | Grenze: ausführbar sind nur $Q > Q_{\min}$ |
+| $\rho_p = \lambda p$ | Auslastung ohne Rüsten (in der App ist $p = 1$ min) |
 | $b = s + Qp$ | mittlere Belegung der Station durch ein Los |
 | $a_i$ | Ankunftszeit des Teils $i$ |
-| $R_k$, $F_k$, $S_k$ | Los $k$: vollzählig, fertig, Belegungsdauer |
-| $W$ | mittlere Durchlaufzeit je Teil im stationären Zustand |
-| $Y$, $A$ | Teile, die beim Start eines Loses zurückbleiben; Teile, die während einer Belegung ankommen |
-| $c_a^2$, $c_s^2$ | quadrierte Variationskoeffizienten der Losabstände und der Losbelegung |
-| $\gamma = c/h$ | Rüstkostensatz geteilt durch Lagerkostensatz (Teile) |
-| $c$, $h$ | Rüstkostensatz je Minute, Lagerkostensatz je Teil und Minute |
+| $s_k$, $R_k$, $F_k$, $S_k$ | Los $k$: Rüstzeit, vollzählig, fertig, Belegungsdauer |
+| $A$ | Teile, die während einer Belegung ankommen |
 | $S$, $T$ | Belegungsdauer eines Loses; Durchlaufzeit je Los bei Auftragslosen |
+| $c$, $h$ | Rüstkostensatz je Minute, Lagerkostensatz je Teil und Minute |
+| $\gamma = c/h$ | Rüstkostensatz geteilt durch Lagerkostensatz (Teile) |
 | $C_1$, $C_2$, $Q_{\text{EOQ}}$ | Kosten je Minute in Einheiten von $h$ (Definition 1 und 2), EOQ-Menge |
 """
 

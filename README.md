@@ -76,7 +76,7 @@ Die Messwerte der Tabelle stehen in `tools/MESSREIHE.txt` (erzeugt von `python t
 - **Kosten** sind eine Annahme; an echten Daten ist nichts geprüft.
 - **Parameter bekannt:** Was ein Schätzfehler in λ, s oder p an Q* kostet, ist nicht gerechnet.
 - Der Kern (U-Form und Kapazitätsgrenze) ist bekannter Stoff der Warteschlangentheorie; diese Demo führt ihn mit eigenen Zahlen vor und beansprucht nichts Neues.
-- **Literaturwert nicht verfügbar:** Es wurde keine Quelle mit einem Zahlenbeispiel gelesen, gegen das die Werte geprüft werden konnten.
+- **Kein Literaturvergleich:** Die Werte sind gegen kein veröffentlichtes Zahlenbeispiel geprüft.
 
 ## Befunde und Korrekturen gegenüber der ersten Rechnung
 
@@ -139,11 +139,12 @@ Die Messwerte der Tabelle stehen in `tools/MESSREIHE.txt` (erzeugt von `python t
 
 ## Literatur
 
-- N. S. Karmarkar (1987): Lot Sizes, Lead Times and In-Process Inventories. Management Science 33(3), 409–418. Gelesen: nur die Kurzfassung (Zusammenhang von Losgrößen und Durchlaufzeiten).
-- S. Benjaafar (1996): On production batches, transfer batches, and lead times. IIE Transactions 28(5), 357–362. Gelesen: nur die Kurzfassung (Transferlose).
-- S. E. Elmaghraby (1978): The Economic Lot Scheduling Problem (ELSP): Review and Extensions. Management Science 24(6), 587–598. Gelesen: nur die Kurzfassung (Mehrproduktfall und Machbarkeit).
+- A. M. Noblesse, R. N. Boute, M. R. Lambrecht, B. Van Houdt (2014): Lot sizing and lead time decisions in production/inventory systems. International Journal of Production Economics 155, 351–360. Gelesen: Autorenfassung vom April 2014 ([Universität Antwerpen](https://win.uantwerpen.be/~vanhoudt/papers/2014/IJPE2013.pdf)). Dort steht: Mit Rüstzeit je Los können sehr kleine Lose die Verkehrsintensität erhöhen, mit langen Warteschlangen; bei sehr großen Losen wächst die Durchlaufzeit mit der Losgröße (mit Verweis auf Karmarkar 1987).
+- N. S. Karmarkar (1987): Lot Sizes, Lead Times and In-Process Inventories. Management Science 33(3), 409–418. Zitiert nach Noblesse u. a. (nicht selbst gelesen).
+- I. Adan, J. Resing (2015): Queueing Systems. Vorlesungsskript, TU Eindhoven ([frei beim Autor](https://iadan.win.tue.nl/queueing.pdf)): Erlang-Verteilung, Gesetz von Little, Formel nach Pollaczek-Khinchine.
+- Vorlesung 2V050, Kapitel 10 „Queueing systems with general interarrival times“ ([Seite von I. Adan](https://iadan.win.tue.nl/2V050/h10.pdf)): Näherung der Wartezeit bei allgemeinen Ankunftsabständen; für hohe Auslastung mit Verweis auf Kingman (1962).
 
-Keine der Quellen wurde im Volltext gelesen; die Zahlen dieser Demo stammen aus der eigenen Rechnung.
+Die Zahlen dieser Demo stammen aus der eigenen Rechnung, nicht aus den genannten Arbeiten.
 
 ## Lokal ausführen
 
